@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-20)
+## Unreleased (2026-11-30)
 
 <section class="commits">
 
@@ -12,6 +12,11 @@
 
 <details>
 
+-   [`942eaea`](https://github.com/stdlib-js/stdlib/commit/942eaea758b25b61bf3bc69f591f94ec590f8c3e) - **chore:** clean-up [(#16745)](https://github.com/stdlib-js/stdlib/pull/16745) _(by Philipp Burckhardt)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
+-   [`685bf82`](https://github.com/stdlib-js/stdlib/commit/685bf820e417041661cc3fc3552fdbb69a05fea8) - **test:** migrate `constants/float16/ln-two-pi` to ULP-based assertions [(#16185)](https://github.com/stdlib-js/stdlib/pull/16185) _(by Athan Reines)_
+-   [`2ed1ecc`](https://github.com/stdlib-js/stdlib/commit/2ed1ecc4ededcbe2eee6cf7ecbdfe783a6735d74) - **test:** migrate `constants/float16/ln-sqrt-two-pi` to ULP-based assertions [(#16215)](https://github.com/stdlib-js/stdlib/pull/16215) _(by Athan Reines)_
+-   [`e0b90b1`](https://github.com/stdlib-js/stdlib/commit/e0b90b18d5dfe9738cfb09f2face2b6ed91d5215) - **test:** migrate `constants/float16/ln-two` to ULP-based assertions [(#16208)](https://github.com/stdlib-js/stdlib/pull/16208) _(by Athan Reines)_
 -   [`cd798a3`](https://github.com/stdlib-js/stdlib/commit/cd798a391f5286cd335e4bd342d3d5229fc80dec) - **test:** migrate `constants/float16/ln-half` to ULP-based assertions [(#16173)](https://github.com/stdlib-js/stdlib/pull/16173) _(by Athan Reines)_
 -   [`71017b3`](https://github.com/stdlib-js/stdlib/commit/71017b38fb05a0008d1e777e80904349653d5787) - **test:** migrate `constants/float16/pi-squared` to ULP-based assertions [(#16170)](https://github.com/stdlib-js/stdlib/pull/16170) _(by Athan Reines)_
 -   [`1a081e7`](https://github.com/stdlib-js/stdlib/commit/1a081e7655c4fab2d9eee0ab960b9118cbc6813f) - **test:** migrate `constants/float16/ln-ten` to ULP-based assertions [(#16130)](https://github.com/stdlib-js/stdlib/pull/16130) _(by Athan Reines)_

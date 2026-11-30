@@ -55,7 +55,6 @@
     "@stdlib/constants-float16-two-pi": "^0.1.1",
     "@stdlib/constants-float32-pi": "^0.1.1",
     "@stdlib/math-base-special-abs": "^0.2.3",
-    "@stdlib/math-base-special-absf": "^0.2.3",
     "@stdlib/math-base-special-cbrt": "^0.2.3",
     "@stdlib/math-base-special-ln": "^0.2.5",
     "@stdlib/math-base-special-lnf": "^0.0.4",
